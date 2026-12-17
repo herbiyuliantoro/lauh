@@ -15,9 +15,11 @@ Namanya diambil dari *lauh*, papan kayu yang dari dulu dipakai santri untuk meng
 ## Apa yang bisa dilakukan
 
 - **Menghafal ayat baru.** Bisa langsung di halaman mushaf Madinah (ayat target ditandai), atau satu-satu di tampilan sendiri. Atur sendiri ayatnya dari mana sampai mana dan berapa kali diulang: per ayat, per rentang, atau bertahap (1, lalu 1–2, lalu 1–3 …).
-- **Muroja'ah dengan ayat ditutup.** Kamu mengingat sendiri dulu, baru dicek. Ayat yang salah bisa ditandai per kata.
-- **Tes halaman.** Pilih satu halaman atau beberapa halaman, semua ayat ditutup, lalu setor dan nilai tiap ayat. Cocok untuk hafalan yang pecah-pecah: bagian yang bolong otomatis diulang lebih sering.
-- **Jadwal muroja'ah otomatis.** Yang mulai lupa muncul lebih cepat, yang sudah kuat diberi jeda lebih panjang.
+- **Muroja'ah per halaman, ayat demi ayat.** Ayat ditutup, kamu setor dulu baru dicek, lalu nilai tiap ayat (Lancar, Ragu, atau Lupa) dan tandai kata yang salah.
+- **Tes halaman.** Pilih bagiannya lewat surat, juz, atau halaman. Cocok untuk hafalan yang pecah-pecah: bagian yang bolong otomatis diulang lebih sering.
+- **Jadwal muroja'ah otomatis per halaman.** Halaman yang mulai lupa muncul lebih cepat, yang sudah kuat diberi jeda lebih panjang. Satu ayat lupa berarti halaman itu diulang besok.
+- **Peta hafalan.** Semua halaman diberi warna hijau, kuning, atau merah sesuai hasil tes terakhir. Tap satu halaman untuk melihat riwayat tesnya, ayat yang lemah, dan kata yang sering salah.
+- **Latihan ayat lemah.** Ayat yang sering ragu atau lupa dikumpulkan dari semua halaman, lalu dilatih: disambung dari ayat sebelumnya, diulang sampai lancar, dan dilatih lagi di hari berikutnya. Ayat yang mirip diberi peringatan supaya tidak tertukar.
 - **Ulang sebelum tidur.** Hafalan hari ini diulang sebelum tidur, lalu dicek besok pagi.
 - **Pengingat** di jam yang kamu pilih.
 - **Target, statistik, dan hitungan hari berturut-turut.** Boleh bolong sehari tiap minggu, supaya tidak langsung menyerah.
@@ -34,6 +36,10 @@ Namanya diambil dari *lauh*, papan kayu yang dari dulu dipakai santri untuk meng
 | Muroja'ah dengan ayat ditutup, bukan cuma dibaca ulang | Roediger & Karpicke 2006; Karpicke & Roediger 2008 |
 | Jadwal ulang menyesuaikan kuat-lemahnya hafalan | Cepeda dkk. 2008; FSRS (Ye dkk. 2022) |
 | Hafalan baru harus benar beberapa kali tanpa melihat | Rawson & Dunlosky 2011 |
+| Ayat lemah dilatih sampai lancar, lalu diulang lagi di hari lain | Successive relearning: Rawson & Dunlosky 2011, 2022; Bahrick dkk. 1993 |
+| Ayat yang salah dicoba lagi setelah jeda, bukan langsung | Karpicke & Roediger 2007 |
+| Bacaan yang benar ditunjukkan setelah salah | Pashler dkk. 2005 |
+| Ayat lemah dari beberapa halaman dicampur | Brunmair & Richter 2019 |
 | Dibaca dengan suara, bukan dalam hati | MacLeod dkk. 2010 |
 | Diulang sebelum tidur, dicek besok pagi | Gais, Lucas & Born 2006 |
 | Muroja'ah di waktu yang sama tiap hari | Gollwitzer & Sheeran 2006; Lally dkk. 2010 |
@@ -110,7 +116,7 @@ Buka tab [**Issues**](../../issues) lalu tulis masalah atau usulmu. Jangan tulis
 
 **Lauh: Quran Memorisation**. *Memorise for keeps, review with ease.*
 
-Lauh helps you memorise new ayat and keep the old ones, using methods from memory research: hidden-text review (retrieval practice), automatic spaced review (FSRS), repeated correct recall before an ayah counts as memorised, reciting aloud, review before sleep, and daily reminders. A page test finds the gaps in patchy memorisation, and recitations can be downloaded for offline listening. Free, no ads, no account.
+Lauh helps you memorise new ayat and keep the old ones, using methods from memory research: hidden-text review (retrieval practice), automatic spaced review (FSRS), repeated correct recall before an ayah counts as memorised, reciting aloud, review before sleep, and daily reminders. Review works page by page, ayah by ayah, and a page map shows which pages are fluent, hesitant or forgotten. A weak-ayat practice collects the ayat you keep missing from every page and drills them with successive relearning (recite from the ayah before, repeat until fluent, practise again on later days). Recitations can be downloaded for offline listening. Free, no ads, no account.
 
 [**⬇ Download the latest version**](../../releases/latest) (Android 8 or newer)
 
