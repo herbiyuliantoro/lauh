@@ -16,6 +16,7 @@ Namanya diambil dari *lauh*, papan kayu yang dari dulu dipakai santri untuk meng
 
 - **Satu alur harian.** Beranda menunjukkan urutannya: muroja'ah, ayat lemah, hafalan baru, lalu ulang sebelum tidur. Tinggal tekan satu tombol.
 - **Menghafal ayat baru.** Bisa langsung di halaman mushaf Madinah (ayat target ditandai), atau satu-satu di tampilan sendiri. Atur sendiri ayatnya dari mana sampai mana dan berapa kali diulang: per ayat, per rentang, atau bertahap (1, lalu 1–2, lalu 1–3 …).
+- **Hafalkan satu halaman.** Halaman dibagi jadi potongan kecil, disambung sedikit demi sedikit, lalu ditutup dengan setor satu halaman penuh. Bisa dicicil beberapa hari.
 - **Muroja'ah per halaman, ayat demi ayat.** Ayat ditutup, kamu setor dulu baru dicek, lalu nilai tiap ayat (Lancar, Ragu, atau Lupa) dan tandai kata yang salah.
 - **Tes halaman.** Pilih bagiannya lewat surat, juz, atau halaman. Cocok untuk hafalan yang pecah-pecah: bagian yang bolong otomatis diulang lebih sering.
 - **Jadwal muroja'ah otomatis per halaman.** Halaman yang mulai lupa muncul lebih cepat, yang sudah kuat diberi jeda lebih panjang. Satu ayat lupa berarti halaman itu diulang besok.
@@ -120,7 +121,7 @@ Buka tab [**Issues**](../../issues) lalu tulis masalah atau usulmu. Jangan tulis
 
 **Lauh: Quran Memorisation**. *Memorise for keeps, review with ease.*
 
-Lauh helps you memorise new ayat and keep the old ones, using methods from memory research: hidden-text review (retrieval practice), automatic spaced review (FSRS), repeated correct recall before an ayah counts as memorised, reciting aloud, review before sleep, and daily reminders. Review works page by page, ayah by ayah, and a page map shows which pages are fluent, hesitant or forgotten. A weak-ayat practice collects the ayat you keep missing from every page and drills them with successive relearning (recite from the ayah before, repeat until fluent, practise again on later days). Home shows one daily routine, words you often miss can be marked and fade as you improve, and "continue the ayah" quizzes work like a contest. Recitations can be downloaded for offline listening. Free, no ads, no account.
+Lauh helps you memorise new ayat and keep the old ones, using methods from memory research: hidden-text review (retrieval practice), automatic spaced review (FSRS), repeated correct recall before an ayah counts as memorised, reciting aloud, review before sleep, and daily reminders. Review works page by page, ayah by ayah, and a page map shows which pages are fluent, hesitant or forgotten. A weak-ayat practice collects the ayat you keep missing from every page and drills them with successive relearning (recite from the ayah before, repeat until fluent, practise again on later days). A whole page can be memorised in small pieces that are joined step by step. Home shows one daily routine, words you often miss can be marked and fade as you improve, and "continue the ayah" quizzes work like a contest. Recitations can be downloaded for offline listening. Free, no ads, no account.
 
 [**⬇ Download the latest version**](../../releases/latest) (Android 8 or newer)
 
