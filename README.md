@@ -14,6 +14,7 @@ Namanya diambil dari *lauh*, papan kayu yang dari dulu dipakai santri untuk meng
 
 ## Apa yang bisa dilakukan
 
+- **Kenalan dulu.** Pengguna baru langsung mencoba satu ayat dan melihat fitur utamanya, sekitar satu menit. Bisa dilewati.
 - **Satu alur harian.** Beranda menunjukkan urutannya: muroja'ah, ayat lemah, hafalan baru, lalu ulang sebelum tidur. Tinggal tekan satu tombol.
 - **Menghafal ayat baru.** Bisa langsung di halaman mushaf Madinah (ayat target ditandai), atau satu-satu di tampilan sendiri. Atur sendiri ayatnya dari mana sampai mana dan berapa kali diulang: per ayat, per rentang, atau bertahap (1, lalu 1–2, lalu 1–3 …).
 - **Hafalkan satu halaman.** Halaman dibagi jadi potongan kecil, disambung sedikit demi sedikit, lalu ditutup dengan setor satu halaman penuh. Bisa dicicil beberapa hari.
